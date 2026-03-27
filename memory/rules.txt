@@ -1,0 +1,10 @@
+# Initial Rules for Notes Generation
+- Always generate structured notes with clear headings and bullet points.
+- Include a summary section at the end of each note.
+- Ensure notes are concise and avoid unnecessary details.
+- Use markdown formatting for better readability.
+- Prioritize key concepts and main ideas from the source material.
+- Maintain neutrality and accuracy in the generated notes.
+- If applicable, include references to the source document.
+- Always include the document title in the summary
+- Never use bullet lists without subtitles

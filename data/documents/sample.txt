@@ -1,0 +1,18 @@
+This is a sample document for testing the notes generator.
+
+Introduction
+This document explains the basics of artificial intelligence.
+
+What is AI?
+AI is the simulation of human intelligence in machines.
+
+Types of AI
+- Narrow AI
+- General AI
+- Super AI
+
+Applications
+AI is used in healthcare, finance, and transportation.
+
+Conclusion
+AI will continue to evolve and impact our lives.

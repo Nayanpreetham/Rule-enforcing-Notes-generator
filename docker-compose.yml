@@ -1,0 +1,12 @@
+version: '3.8'
+services:
+  notes-gen:
+    build: .
+    ports:
+      - "8501:8501"
+      - "8000:8000"
+    volumes:
+      - .:/app
+      - ./data:/app/data
+      - ./memory:/app/memory
+

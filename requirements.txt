@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+pypdf2
+sentence-transformers
+python-dotenv
+pydantic
+pydantic-settings
+click
+python-multipart
+langchain-huggingface
+transformers
+accelerate
+streamlit
